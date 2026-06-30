@@ -1,0 +1,46 @@
+schema_version: emoagent.plugin.v0.2
+id: com.longyisang.amap-weather
+name: Amap Weather
+version: 0.1.2
+emoagent_version: ">=0.2.0"
+
+runtime:
+  kind: managed_python_process
+  entry: main.py
+
+access:
+  tier: runtime_safe
+  capabilities:
+    - tool.register
+    - plugin.kv
+
+hooks: []
+
+settings:
+  key: settings
+  schema:
+    type: object
+    required:
+      - amap_key
+      - city_adcode
+    properties:
+      amap_key:
+        type: string
+        title: 高德 Web服务 Key
+        description: 高德开放平台 Web 服务 Key。
+        secret: true
+      city_adcode:
+        type: string
+        title: 地区 adcode
+        description: 例如北京东城区 110101。
+      extensions:
+        type: string
+        title: 默认查询类型
+        description: base 查询实时天气，all 查询未来天气预报。
+        enum:
+          - base
+          - all
+        enum_titles:
+          base: 实况天气
+          all: 预报天气
+        default: base

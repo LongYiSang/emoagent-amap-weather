@@ -1,0 +1,5 @@
+[project]
+name = "emoagent-amap-weather"
+version = "0.1.2"
+requires-python = ">=3.12"
+dependencies = []
