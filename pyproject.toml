@@ -1,5 +1,6 @@
 [project]
 name = "emoagent-amap-weather"
 version = "0.1.2"
+license = "MIT"
 requires-python = ">=3.12"
 dependencies = []
