@@ -1,7 +1,7 @@
 schema_version: emoagent.plugin.v0.2
 id: com.longyisang.amap-weather
 name: Amap Weather
-version: 0.1.2
+version: 0.1.3
 emoagent_version: ">=0.2.0"
 
 runtime:
@@ -13,6 +13,9 @@ access:
   capabilities:
     - tool.register
     - plugin.kv
+
+tool_defaults:
+  routing_class: casual
 
 hooks: []
 

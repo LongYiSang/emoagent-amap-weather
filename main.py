@@ -60,7 +60,7 @@ def build_amap_url(amap_key: str, city_adcode: str, extensions: str) -> str:
 
 def fetch_amap_weather(amap_key: str, city_adcode: str, extensions: str) -> dict[str, Any]:
     url = build_amap_url(amap_key, city_adcode, extensions)
-    req = urllib.request.Request(url, headers={"User-Agent": "emoagent-amap-weather/0.1.2"})
+    req = urllib.request.Request(url, headers={"User-Agent": "emoagent-amap-weather/0.1.3"})
     with urllib.request.urlopen(req, timeout=5) as resp:
         raw = resp.read().decode("utf-8")
     data = json.loads(raw)

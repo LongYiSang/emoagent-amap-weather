@@ -5,7 +5,7 @@
 ## 基本信息
 
 - 插件 ID：`com.longyisang.amap-weather`
-- 当前版本：`0.1.2`
+- 当前版本：`0.1.3`
 - Runtime：`managed_python_process`
 - 工具：`weather`
 - 权限能力：`tool.register`、`plugin.kv`
@@ -49,7 +49,7 @@ POST /api/plugins/install/local
 {"path":"../emoagent-amap-weather"}
 ```
 
-如果本地已经安装过旧版本，当前 manifest 版本是 `0.1.2`，可以作为新版本安装，避免和已存在的 `0.1.0` / `0.1.1` 包冲突。
+如果本地已经安装过旧版本，当前 manifest 版本是 `0.1.3`，可以作为新版本安装，避免和已存在的 `0.1.0` / `0.1.1` / `0.1.2` 包冲突。
 
 ## 启用授权
 
